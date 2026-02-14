@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      function showMessage() {
+        document.getElementById("message").innerText =
+          "Thank you for contacting me!";
+      }
+    </script>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li>
+          <a href="projects.html">Projects & skills</a>
+          <ul class="dropdown">
+            <li><a href="projects.html" class="project-link">Project</a></li>
+            <li><a href="skills.html" class="skills-link">Skills</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <h1>My personal Data</h1>
+    <p>Phone: +852 12345678<br />Email: 12345@gmail.com</p>
+
+    <h1>Contact Me</h1>
+    <form
+      onsubmit="
+        showMessage();
+        alert('✓ Data successfully stored!');
+        return false;
+      "
+    >
+      <label>Name: <input type="text" required /></label><br /><br />
+      <label>Email: <input type="email" required /></label><br /><br />
+      <input type="submit" value="Submit" />
+    </form>
+    <p id="message"></p>
+  </body>
+</html>

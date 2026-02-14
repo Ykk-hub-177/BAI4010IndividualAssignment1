@@ -1,0 +1,119 @@
+/* Base styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f9f9f9;
+}
+
+/* Navigation - Base styles */
+nav ul {
+  list-style-type: none;
+  background-color: navy;
+  padding: 10px;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-right: 20px;
+  position: relative;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+  display: block;
+}
+
+nav ul li a.active {
+  font-weight: bold;
+  border-bottom: 2px solid gold;
+}
+
+/* Dropdown menu */
+nav ul li ul.dropdown {
+  display: none;
+  position: absolute;
+  background-color: #333;
+  padding: 15px;
+  min-width: 200px;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  top: 100%;
+  left: 0;
+}
+
+nav ul li:hover ul.dropdown {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+nav ul li ul.dropdown li {
+  display: block;
+  margin: 0;
+}
+
+nav ul li ul.dropdown li a {
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+nav ul li ul.dropdown li a:hover {
+  background-color: #444;
+  border-radius: 4px;
+}
+
+/* Table styles */
+table {
+  border-collapse: collapse;
+  width: 50%;
+  margin: 20px 0;
+}
+
+table th,
+table td {
+  padding: 8px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+table th {
+  background-color: gold;
+}
+
+img {
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  max-width: 100%;
+  height: auto;
+}
+
+img:hover {
+  transform: scale(1.1);
+}
+
+.skills-list {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.skills-list li {
+  margin: 10px 0;
+}
+
+form {
+  max-width: 500px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#message {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
